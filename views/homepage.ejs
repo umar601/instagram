@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Page</title>
+ <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="head">
+        <img src="<%= userdata.posts[0].image %>" alt="profile pic">
+        
+        <div class="stats">
+            <div class="stat-item">
+                <h1><%= userdata.posts.length %></h1>
+                <p>Posts</p>
+            </div>
+            <div class="stat-item">
+                <h1><%= userdata.followers %></h1>
+                <p>Followers</p>
+            </div>
+            <div class="stat-item">
+                <h1><%= userdata.following %></h1>
+                <p>Following</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="profile-info">
+        <h1><%= userdata.name %></h1>    
+    </div>
+    
+    <button>Edit Profile</button>
+    
+    <h3>Posts</h3>
+    
+    <div class="posts-grid">
+        <% for(let i=0;i<userdata.posts.length;i++){ %>
+        <div class="post">
+            <img src="<%= userdata.posts[i].image %>" alt="Post image">
+
+            <span>❤️</span>
+            <h3><%= userdata.posts[i].likes %></h3>
+                
+            <span>💬</span>
+            <h3><%= userdata.posts[i].comments %></h3>
+              
+        </div>
+        <% } %>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

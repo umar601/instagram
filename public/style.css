@@ -1,0 +1,170 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #fafafa;
+            color: #262626;
+            line-height: 1.5;
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .head {
+            display: flex;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid #dbdbdb;
+            margin-bottom: 20px;
+        }
+        
+        .head img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #e1306c;
+            margin-right: 30px;
+        }
+        
+        .stats {
+            display: flex;
+            gap: 20px;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-item h1 {
+            font-size: 20px;
+            font-weight: 600;
+        }
+        
+        .stat-item p {
+            font-size: 14px;
+            color: #8e8e8e;
+        }
+        
+        .profile-info {
+            margin: 15px 0;
+        }
+        
+        .profile-info h1 {
+            font-size: 24px;
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+        
+        button {
+            background-color: #0095f6;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 20px;
+            transition: background-color 0.2s;
+        }
+        
+        button:hover {
+            background-color: #0087e6;
+        }
+        
+        h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin: 20px 0;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #dbdbdb;
+        }
+        
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .post {
+            /* position: relative; */
+            /* aspect-ratio: 1; */
+            border-radius: 3px;
+            /* overflow: hidden; */
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        
+        .post img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+/*         
+        .post-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.4);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        .post:hover .post-overlay {
+            opacity: 1;
+        }
+        
+        .post-stat {
+            display: flex;
+            align-items: center;
+            font-weight: 600;
+        } */
+/*         
+        @media (max-width: 768px) {
+            .head {
+                flex-direction: column;
+                text-align: center;
+                padding: 15px 0;
+            }
+            
+            .head img {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+            
+            .stats {
+                justify-content: center;
+            }
+            
+            .posts-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .posts-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats {
+                gap: 15px;
+            }
+            
+            .stat-item h1 {
+                font-size: 18px;
+            }
+        }
+    */

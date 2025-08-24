@@ -1,0 +1,200 @@
+{
+  "imrankhan": {
+    "name": "Imran Khan",
+    "followers": 18000000,
+    "following": 50,
+    "posts": [
+      {
+        "image": "https://unsplash.com/photos/pkFpmpGX2TE/download?force=true&w=800",
+        "likes": 250000,
+        "comments": 12000
+      },
+      {
+        "image": "https://unsplash.com/photos/2Hpp2bevgFc/download?force=true&w=800",
+        "likes": 180000,
+        "comments": 9500
+      },
+      {
+        "image": "https://unsplash.com/photos/2Hpp2bevgFc/download?force=true&w=800",
+        "likes": 320000,
+        "comments": 20000
+      }
+    ]
+  },
+  "atifaslam": {
+    "name": "Atif Aslam",
+    "followers": 6000000,
+    "following": 100,
+    "posts": [
+      {
+        "image": "https://unsplash.com/photos/a-man-posing-for-a-picture-c_hHYofbXh8/download?force=true&w=800",
+        "likes": 120000,
+        "comments": 8000
+      },
+      {
+        "image": "https://unsplash.com/photos/pkFpmpGX2TE/download?force=true&w=800",
+        "likes": 95000,
+        "comments": 5000
+      },
+      {
+        "image": "https://unsplash.com/photos/2Hpp2bevgFc/download?force=true&w=800",
+        "likes": 135000,
+        "comments": 10000
+      }
+    ]
+  },
+  "ali_zafar": {
+    "name": "Ali Zafar",
+    "followers": 4000000,
+    "following": 80,
+    "posts": [
+      {
+        "image": "https://unsplash.com/photos/a-man-with-a-beard-EugzgFKyHG4/download?force=true&w=800",
+        "likes": 89000,
+        "comments": 4200
+      },
+      {
+        "image": "https://unsplash.com/photos/pkFpmpGX2TE/download?force=true&w=800",
+        "likes": 120000,
+        "comments": 5600
+      },
+      {
+        "image": "https://unsplash.com/photos/2Hpp2bevgFc/download?force=true&w=800",
+        "likes": 110000,
+        "comments": 4800
+      }
+    ]
+  },
+  "mahirakhan": {
+    "name": "Mahira Khan",
+    "followers": 9500000,
+    "following": 300,
+    "posts": [
+      {
+        "image": "https://unsplash.com/photos/a-man-posing-for-a-picture-c_hHYofbXh8/download?force=true&w=800",
+        "likes": 210000,
+        "comments": 12000
+      },
+      {
+        "image": "https://unsplash.com/photos/a-man-with-a-beard-EugzgFKyHG4/download?force=true&w=800",
+        "likes": 185000,
+        "comments": 9000
+      },
+      {
+        "image": "https://unsplash.com/photos/pkFpmpGX2TE/download?force=true&w=800",
+        "likes": 230000,
+        "comments": 14000
+      }
+    ]
+  },
+  "fawadkhan": {
+    "name": "Fawad Khan",
+    "followers": 7000000,
+    "following": 60,
+    "posts": [
+      {
+        "image": "https://unsplash.com/photos/2Hpp2bevgFc/download?force=true&w=800",
+        "likes": 150000,
+        "comments": 7200
+      },
+      {
+        "image": "https://unsplash.com/photos/a-man-posing-for-a-picture-c_hHYofbXh8/download?force=true&w=800",
+        "likes": 180000,
+        "comments": 8500
+      },
+      {
+        "image": "https://unsplash.com/photos/a-man-with-a-beard-EugzgFKyHG4/download?force=true&w=800",
+        "likes": 200000,
+        "comments": 10000
+      }
+    ]
+  },
+  "shahidafridi": {
+    "name": "Shahid Afridi",
+    "followers": 11000000,
+    "following": 150,
+    "posts": [
+      {
+        "image": "https://unsplash.com/photos/pkFpmpGX2TE/download?force=true&w=800",
+        "likes": 250000,
+        "comments": 15000
+      },
+      {
+        "image": "https://unsplash.com/photos/2Hpp2bevgFc/download?force=true&w=800",
+        "likes": 190000,
+        "comments": 12000
+      },
+      {
+        "image": "https://unsplash.com/photos/a-man-posing-for-a-picture-c_hHYofbXh8/download?force=true&w=800",
+        "likes": 220000,
+        "comments": 13000
+      }
+    ]
+  },
+  "babarazam": {
+    "name": "Babar Azam",
+    "followers": 14000000,
+    "following": 90,
+    "posts": [
+      {
+        "image": "https://unsplash.com/photos/a-man-with-a-beard-EugzgFKyHG4/download?force=true&w=800",
+        "likes": 300000,
+        "comments": 20000
+      },
+      {
+        "image": "https://unsplash.com/photos/pkFpmpGX2TE/download?force=true&w=800",
+        "likes": 280000,
+        "comments": 18000
+      },
+      {
+        "image": "https://unsplash.com/photos/2Hpp2bevgFc/download?force=true&w=800",
+        "likes": 350000,
+        "comments": 22000
+      }
+    ]
+  },
+  "wasimakram": {
+    "name": "Wasim Akram",
+    "followers": 5000000,
+    "following": 70,
+    "posts": [
+      {
+        "image": "https://unsplash.com/photos/a-man-posing-for-a-picture-c_hHYofbXh8/download?force=true&w=800",
+        "likes": 120000,
+        "comments": 5000
+      },
+      {
+        "image": "https://unsplash.com/photos/a-man-with-a-beard-EugzgFKyHG4/download?force=true&w=800",
+        "likes": 140000,
+        "comments": 6000
+      },
+      {
+        "image": "https://unsplash.com/photos/pkFpmpGX2TE/download?force=true&w=800",
+        "likes": 130000,
+        "comments": 5500
+      }
+    ]
+  },
+  "abdul_sattar_edhi": {
+    "name": "Abdul Sattar Edhi",
+    "followers": 3000000,
+    "following": 0,
+    "posts": [
+      {
+        "image": "https://unsplash.com/photos/2Hpp2bevgFc/download?force=true&w=800",
+        "likes": 200000,
+        "comments": 15000
+      },
+      {
+        "image": "https://unsplash.com/photos/a-man-posing-for-a-picture-c_hHYofbXh8/download?force=true&w=800",
+        "likes": 250000,
+        "comments": 18000
+      },
+      {
+        "image": "https://unsplash.com/photos/a-man-with-a-beard-EugzgFKyHG4/download?force=true&w=800",
+        "likes": 270000,
+        "comments": 20000
+      }
+    ]
+  }
+}
